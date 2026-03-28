@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-27T22:48:09 PDT" name="Surefire suite" finished-at="2026-03-27T22:48:56 PDT" duration-ms="47192">
+    <groups>
+      <group name="sanity">
+        <method signature="LoginTest.executeLogin()[pri:0, instance:TestClass.LoginTest@358c99f5]" name="executeLogin" class="TestClass.LoginTest"/>
+        <method signature="LogoutTest.logout()[pri:0, instance:TestClass.LogoutTest@3ee0fea4]" name="logout" class="TestClass.LogoutTest"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-03-27T22:48:09 PDT" name="Surefire test" finished-at="2026-03-27T22:48:56 PDT" duration-ms="47192">
+      <class name="TestClass.LogoutTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LogoutTest@3ee0fea4]" started-at="2026-03-27T22:48:28 PDT" name="launchBrowser" finished-at="2026-03-27T22:48:30 PDT" duration-ms="2356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="logout()[pri:0, instance:TestClass.LogoutTest@3ee0fea4]" started-at="2026-03-27T22:48:30 PDT" name="logout" finished-at="2026-03-27T22:48:34 PDT" duration-ms="4211" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LogoutTest@3ee0fea4]" started-at="2026-03-27T22:48:34 PDT" name="closeBrowser" finished-at="2026-03-27T22:48:35 PDT" duration-ms="490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClass.LogoutTest -->
+      <class name="TestClass.NewAppoinmentTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.NewAppoinmentTest@48524010]" started-at="2026-03-27T22:48:35 PDT" name="launchBrowser" finished-at="2026-03-27T22:48:38 PDT" duration-ms="2794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="createAppoinment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.NewAppoinmentTest@48524010]" started-at="2026-03-27T22:48:38 PDT" name="createAppoinment" data-provider="bookappoinment" finished-at="2026-03-27T22:48:45 PDT" duration-ms="7561" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[03/30/2024]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[This is a pediatric appoinment]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createAppoinment -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.NewAppoinmentTest@48524010]" started-at="2026-03-27T22:48:45 PDT" name="closeBrowser" finished-at="2026-03-27T22:48:46 PDT" duration-ms="523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.NewAppoinmentTest@48524010]" started-at="2026-03-27T22:48:46 PDT" name="launchBrowser" finished-at="2026-03-27T22:48:48 PDT" duration-ms="2396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="createAppoinment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.NewAppoinmentTest@48524010]" started-at="2026-03-27T22:48:48 PDT" name="createAppoinment" data-provider="bookappoinment" finished-at="2026-03-27T22:48:55 PDT" duration-ms="7188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[12/09/1995]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[This is a old age appoinment]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createAppoinment -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.NewAppoinmentTest@48524010]" started-at="2026-03-27T22:48:55 PDT" name="closeBrowser" finished-at="2026-03-27T22:48:56 PDT" duration-ms="414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClass.NewAppoinmentTest -->
+      <class name="TestClass.LoginTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LoginTest@358c99f5]" started-at="2026-03-27T22:48:21 PDT" name="launchBrowser" finished-at="2026-03-27T22:48:25 PDT" duration-ms="4512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="executeLogin()[pri:0, instance:TestClass.LoginTest@358c99f5]" started-at="2026-03-27T22:48:25 PDT" name="executeLogin" finished-at="2026-03-27T22:48:27 PDT" duration-ms="1849" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- executeLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LoginTest@358c99f5]" started-at="2026-03-27T22:48:27 PDT" name="closeBrowser" finished-at="2026-03-27T22:48:28 PDT" duration-ms="685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClass.LoginTest -->
+      <class name="TestClass.AppointmentHisTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.AppointmentHisTest@35083305]" started-at="2026-03-27T22:48:09 PDT" name="launchBrowser" finished-at="2026-03-27T22:48:12 PDT" duration-ms="3414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="ValidateAppoinments()[pri:0, instance:TestClass.AppointmentHisTest@35083305]" started-at="2026-03-27T22:48:12 PDT" name="ValidateAppoinments" finished-at="2026-03-27T22:48:20 PDT" duration-ms="8248" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ValidateAppoinments -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.AppointmentHisTest@35083305]" started-at="2026-03-27T22:48:20 PDT" name="closeBrowser" finished-at="2026-03-27T22:48:21 PDT" duration-ms="427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClass.AppointmentHisTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+    <line>
+      <![CDATA[test started]]>
+    </line>
+    <line>
+      <![CDATA[test passed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-27T22:40:55 PDT" name="Suite" finished-at="2026-03-27T22:41:07 PDT" duration-ms="12263">
+    <groups>
+      <group name="sanity">
+        <method signature="LoginTest.executeLogin()[pri:0, instance:TestClass.LoginTest@6adbc9d]" name="executeLogin" class="TestClass.LoginTest"/>
+        <method signature="LogoutTest.logout()[pri:0, instance:TestClass.LogoutTest@6302bbb1]" name="logout" class="TestClass.LogoutTest"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-03-27T22:40:55 PDT" name="Test" finished-at="2026-03-27T22:41:07 PDT" duration-ms="12263">
+      <class name="TestClass.LogoutTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LogoutTest@6302bbb1]" started-at="2026-03-27T22:41:00 PDT" name="launchBrowser" finished-at="2026-03-27T22:41:02 PDT" duration-ms="2244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="logout()[pri:0, instance:TestClass.LogoutTest@6302bbb1]" started-at="2026-03-27T22:41:02 PDT" name="logout" finished-at="2026-03-27T22:41:06 PDT" duration-ms="4541" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LogoutTest@6302bbb1]" started-at="2026-03-27T22:41:06 PDT" name="closeBrowser" finished-at="2026-03-27T22:41:07 PDT" duration-ms="404" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClass.LogoutTest -->
+      <class name="TestClass.LoginTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LoginTest@6adbc9d]" started-at="2026-03-27T22:40:55 PDT" name="launchBrowser" finished-at="2026-03-27T22:40:57 PDT" duration-ms="2777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="executeLogin()[pri:0, instance:TestClass.LoginTest@6adbc9d]" started-at="2026-03-27T22:40:57 PDT" name="executeLogin" finished-at="2026-03-27T22:40:59 PDT" duration-ms="1671" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test started]]>
+            </line>
+            <line>
+              <![CDATA[test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- executeLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LoginTest@6adbc9d]" started-at="2026-03-27T22:40:59 PDT" name="closeBrowser" finished-at="2026-03-27T22:41:00 PDT" duration-ms="552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClass.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
